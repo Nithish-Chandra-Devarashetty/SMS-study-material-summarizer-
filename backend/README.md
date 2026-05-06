@@ -12,7 +12,7 @@ Copy `.env.example` to `.env` and set `OPENAI_API_KEY`.
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-uvicorn app.main:app --reload --port 8000
+python -m uvicorn app.main:app --reload --port 8000
 ```
 
 OpenAPI docs at http://localhost:8000/docs
